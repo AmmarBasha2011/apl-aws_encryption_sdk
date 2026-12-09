@@ -1,20 +1,20 @@
 {
-  "name": "aws_encryption_sdk",
-  "package": "aws-encryption-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة aws_encryption_sdk — مكتبة aws_encryption_sdk للغة APL للغة APL",
-  "description": "مكتبة aws_encryption_sdk للغة APL. كلمات عربية للغة APL تلف حزمة aws_encryption_sdk.",
-  "entry": "aws_encryption_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aws-encryption-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aws_encryption_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aws_encryption_sdk"
+ "name": "aws_encryption_sdk",
+ "package": "aws-encryption-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة aws_encryption_sdk للغة APL",
+ "description": "مكتبة aws_encryption_sdk للغة APL. كلمات عربية للغة APL تلف حزمة aws_encryption_sdk.",
+ "entry": "aws_encryption_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aws-encryption-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aws_encryption_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aws_encryption_sdk"
 }
